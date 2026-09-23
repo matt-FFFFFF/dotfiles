@@ -103,3 +103,5 @@
 [credential "https://gist.github.com"]
 	helper = 
 	helper = !gh auth git-credential
+[gpg "ssh"]
+	allowedSignersFile = /Users/matt/.ssh/allowed_signers

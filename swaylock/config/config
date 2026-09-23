@@ -1,26 +1,26 @@
-color=1a1b26
-inside-color=1a1b26
-inside-clear-color=1a1b26
-inside-caps-lock-color=24283b
-inside-ver-color=1a1b26
-inside-wrong-color=1a1b26
+color=101315
+inside-color=101315
+inside-clear-color=101315
+inside-caps-lock-color=101315
+inside-ver-color=101315
+inside-wrong-color=101315
 
-ring-color=414868
-ring-clear-color=7aa2f7
-ring-caps-lock-color=e0af68
-ring-ver-color=7aa2f7
-ring-wrong-color=f7768e
+ring-color=4b4e55
+ring-clear-color=798186
+ring-caps-lock-color=d9dbdc
+ring-ver-color=798186
+ring-wrong-color=565d60
 
-key-hl-color=9ece6a
-caps-lock-key-hl-color=e0af68
-bs-hl-color=f7768e
-caps-lock-bs-hl-color=f7768e
+key-hl-color=9fa5a9
+caps-lock-key-hl-color=d9dbdc
+bs-hl-color=565d60
+caps-lock-bs-hl-color=565d60
 
-text-color=a9b1d6
-text-clear-color=7aa2f7
-text-caps-lock-color=e0af68
-text-ver-color=7aa2f7
-text-wrong-color=f7768e
+text-color=cacccc
+text-clear-color=798186
+text-caps-lock-color=d9dbdc
+text-ver-color=798186
+text-wrong-color=565d60
 
 line-uses-ring
 separator-color=00000000

@@ -4,7 +4,7 @@ pipx.uvx = true
 
 [tools]
 "aqua:joshmedeski/sesh" = "latest"
-azure = { version = "latest", uvx_args = "--prerelease=allow" }
+bat = "latest"
 bun = "latest"
 eza = "latest"
 fd = "latest"
