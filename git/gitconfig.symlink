@@ -11,10 +11,17 @@
 	gpgSign = true
 
 [diff]
+  tool = nvimdiff
   algorithm = histogram
   colorMoved = plain
   mnemonicPrefix = true
   renames = true
+  indentHeuristic = true
+  colorMovedWS = allow-indentation-change
+
+[difftool "nvimdiff"]
+  prompt = false
+  cmd = nvim -d \"$LOCAL\" \"$REMOTE\"
 
 [user]
 	name = Matt White
@@ -38,7 +45,25 @@
   diff = auto
   status = auto
   branch = auto
-  ui = true
+  ui = auto
+
+[color "status"]
+  added = green
+  changed = yellow
+  untracked = cyan
+
+[color "branch"]
+  current = yellow reverse
+  local = yellow
+  remote = green
+
+[color "diff"]
+  meta = yellow bold
+  commit = green bold
+  frag = magenta bold
+  old = red bold
+  new = green bold
+  whitespace = red reverse 
 
 [core]
   excludesfile = ~/.gitignore
@@ -92,7 +117,6 @@
 [http]
 	postBuffer = 524288000
 
-
 [credential "https://dev.azure.com"]
 	useHttpPath = true
 
@@ -103,5 +127,6 @@
 [credential "https://gist.github.com"]
 	helper = 
 	helper = !gh auth git-credential
+
 [gpg "ssh"]
 	allowedSignersFile = /Users/matt/.ssh/allowed_signers
